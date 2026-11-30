@@ -588,7 +588,7 @@ body:has(.project-window .garden-return:popover-open) .studio > .garden-return {
   width: clamp(1.25rem, 5.8vw, 1.9rem);
   height: auto;
   translate: -50% -50%;
-  filter: brightness(0) invert(1) drop-shadow(0 0 .85px #77e9ffbf);
+  filter: drop-shadow(0 0 .85px #77e9ffbf);
   opacity: 0;
 }
 .about-stack { --sticker-size: 2.15rem; --sticker-top: .08rem; }
